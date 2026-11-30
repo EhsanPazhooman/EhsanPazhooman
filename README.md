@@ -7,7 +7,7 @@ I’m a Software Engineer interested in building software and exploring tools th
 - 💻 Working with **.NET, C#, and SQL Server**
 - 🛠️ Using **Git and GitHub** for version control and collaboration
 - 🧠 Exploring AI-assisted software development
-- 🚀 Building **Codex Agent Harness**
+- 🚀 Building Applications with **AI Agents**
 
 ---
 

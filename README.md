@@ -1,6 +1,6 @@
 ### Ehsan Pazhooman👨‍💻
 
-**`Asp.Net Developer`**
+**Software Engineer**
 
 ### 🧰 Languages and Tools
 #

@@ -11,6 +11,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Software+Engineer;C%23+%26+.NET+Developer;Building+with+AI+Agents;Exploring+Agentic+Engineering" alt="Typing SVG" />
+</p>
+
 ---
 
 ## 👨‍💻 About Me
@@ -65,11 +69,12 @@ across coding sessions.
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EhsanPazhooman&theme=tokyonight" alt="GitHub Stats" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EhsanPazhooman&theme=tokyonight" alt="Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=EhsanPazhooman&show_icons=true&theme=tokyonight&hide_border=true&disable_animations=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=EhsanPazhooman&layout=compact&theme=tokyonight&hide_border=true&disable_animations=false" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -77,6 +82,7 @@ across coding sessions.
 </p>
 
 ---
+
 
 ## 🎯 Current Focus
 
